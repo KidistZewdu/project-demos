@@ -1,10 +1,10 @@
 # Project demos
 
-Short walkthroughs of software projects by Kidist Zewdu. The examples use fictional records, sample prices, or simulated traffic. Each entry explains the problem the project addresses and links to its demo.
+I share short walkthroughs of my software projects. I use fictional records, sample prices, and simulated traffic to show how the projects work.
 
 ## RowMend
 
-RowMend helps people review CSV and Excel files before using them in reports. The demo shows a missing date, two proposed spacing fixes, the cell-by-cell change history, and a CSV export using a fictional inventory.
+I built RowMend to help people review CSV and Excel files before using them in reports. In the demo, I use a fictional inventory to fix a missing date, review two spacing fixes, check the change history, and export a CSV.
 
 <a href="https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/rowmend.mp4"><img src="posters/rowmend.jpg" alt="RowMend walkthrough preview" width="640"></a>
 
@@ -14,7 +14,7 @@ RowMend helps people review CSV and Excel files before using them in reports. Th
 
 - **Quorum** is a full-stack voting app for teams and clubs. The walkthrough uses screenshots from a real local run, from creating a poll and issuing ballot links through sharing the final tally. [Watch the Quorum demo](https://github.com/KidistZewdu/quorum-voting#demo)
 - **መገናኛ · Junction Lab** compares fixed and adaptive signals using simulated vehicle and pedestrian traffic at a junction inspired by Bahir Dar. [Walkthrough (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/junction-lab.mp4)
-- **Kidist Zewdu Portfolio** is a React portfolio with owner-editable projects and skills, plus a contact form that saves inquiries to a private inbox. [Illustrated walkthrough (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/kidist-portfolio.mp4) · [Live portfolio](https://kidist-zewdu.vercel.app)
+- **My portfolio** is a React site where I can update my projects and skills. Its contact form saves inquiries to my private inbox. [Illustrated walkthrough (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/kidist-portfolio.mp4) · [Live portfolio](https://kidist-zewdu.vercel.app)
 
 ## Community and education
 
