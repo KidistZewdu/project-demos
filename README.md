@@ -6,7 +6,7 @@ Short walkthroughs of software projects by Kidist Zewdu. The examples use fictio
 
 - **Quorum** is a full-stack voting app for teams and clubs. The walkthrough uses screenshots from a real local run, from creating a poll and issuing ballot links through sharing the final tally. [Watch the Quorum demo](https://github.com/KidistZewdu/quorum-voting#demo)
 - **መገናኛ · Junction Lab** compares fixed and adaptive signals using simulated vehicle and pedestrian traffic at a junction inspired by Bahir Dar. [Walkthrough (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/junction-lab.mp4)
-- **Kidist Zewdu Portfolio** is a React portfolio with owner-editable projects and skills, plus a contact form that saves inquiries to a private inbox. [Illustrated walkthrough (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/kidist-portfolio.mp4) · [Source code](https://github.com/KidistZewdu/my-portfolio)
+- **Kidist Zewdu Portfolio** is a React portfolio with owner-editable projects and skills, plus a contact form that saves inquiries to a private inbox. [Illustrated walkthrough (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/kidist-portfolio.mp4) · [Live portfolio](https://kidist-zewdu.vercel.app)
 
 ## Community and education
 
