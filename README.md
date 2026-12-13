@@ -2,6 +2,14 @@
 
 Short walkthroughs of software projects by Kidist Zewdu. The examples use fictional records, sample prices, or simulated traffic. Each entry explains the problem the project addresses and links to its demo.
 
+## RowMend
+
+RowMend helps people review CSV and Excel files before using them in reports. The demo shows a missing date, two proposed spacing fixes, the cell-by-cell change history, and a CSV export using a fictional inventory.
+
+<a href="https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/rowmend.mp4"><img src="posters/rowmend.jpg" alt="RowMend walkthrough preview" width="640"></a>
+
+[Watch the 51-second demo (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/rowmend.mp4) · [Source code](https://github.com/KidistZewdu/rowmend)
+
 ## Featured projects
 
 - **Quorum** is a full-stack voting app for teams and clubs. The walkthrough uses screenshots from a real local run, from creating a poll and issuing ballot links through sharing the final tally. [Watch the Quorum demo](https://github.com/KidistZewdu/quorum-voting#demo)
