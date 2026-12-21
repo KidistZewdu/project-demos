@@ -1,6 +1,6 @@
 # Project demos
 
-[**Browse all 29 projects**](#project-index) · [Watch Forma (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/forma.mp4) · [Play Starhop](https://kidistzewdu.github.io/starhop/) · [Visit my portfolio](https://kidist-zewdu.vercel.app/)
+[**Browse all 30 projects**](#project-index) · [Watch Forma (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/forma.mp4) · [Play Starhop](https://kidistzewdu.github.io/starhop/) · [Visit my portfolio](https://kidist-zewdu.vercel.app/)
 
 [![Illustrated stack of project walkthroughs. Open the gallery index.](docs/preview.png)](#project-index)
 
@@ -14,7 +14,7 @@ Choose a project below to launch a live app, play a game or open a short video. 
 | **[Browser games](#browser-games)** | [Starhop](#starhop) · [Finloom](#finloom) |
 | **[Community and education](#community-and-education)** | [Woreta School Portal](#woreta-school-portal) · [Ye Wuha Tigena](#ye-wuha-tigena) · [Little Grove](#little-grove) · [Service Queue](#service-queue) · [Menesha](#menesha) · [UnifiedCare](#unifiedcare) · [Stride](#stride) |
 | **[Orders, bookings, and reporting](#orders-bookings-and-reporting)** | [T-Shaworma](#t-shaworma) · [Kitroom](#kitroom) · [Field Reports](#field-reports) · [Partner Follow-Up Tracker](#partner-follow-up-tracker) · [Secure Orders Lab](#secure-orders-lab) |
-| **[Career and developer tools](#career-and-developer-tools)** | [SkillGraph](#skillgraph) · [LogShield](#logshield) · [Debug Desk](#debug-desk) · [GetLeads](#getleads) |
+| **[Career and developer tools](#career-and-developer-tools)** | [Tegebaban](#tegebaban) · [SkillGraph](#skillgraph) · [LogShield](#logshield) · [Debug Desk](#debug-desk) · [GetLeads](#getleads) |
 | **[Academic projects](#academic-projects)** | [AAU Website Testing](#aau-website-testing) · [Molecule Solubility GNN](#molecule-solubility-gnn) |
 
 ## Featured projects
@@ -210,6 +210,14 @@ Review overdue commitments and prepare a weekly brief. The browser demo uses fic
 Follow an HTTPS order request through a retry and see how PostgreSQL, Redis and Kafka support processing and event delivery in a local lab.
 
 ## Career and developer tools
+
+### Tegebaban
+
+[**Launch Tegebaban**](https://kidistzewdu.github.io/tegebaban/) · [Watch the demo (MP4, 0:30)](https://kidistzewdu.github.io/tegebaban/tegebaban.mp4) · [Sample report](https://github.com/KidistZewdu/tegebaban/blob/main/docs/ticket-conflict.pdf) · [Source code](https://github.com/KidistZewdu/tegebaban) · [All projects ↑](#project-index)
+
+[![Tegebaban compares three rules for a festival ticket. Two allow re-entry and one refuses it.](posters/tegebaban.png)](https://kidistzewdu.github.io/tegebaban/)
+
+Can a guest leave the festival and come back on the same ticket? Compare three rules, find the shortest example where they disagree and download acceptance tests. Try all six simulations in English, Amharic, Afaan Oromoo or Tigrinya.
 
 ### SkillGraph
 
