@@ -2,6 +2,14 @@
 
 I share short walkthroughs of my software projects. I use fictional records, sample prices, and simulated traffic to show how the projects work.
 
+## Forma
+
+Explore 15 gemstones and minerals in 3D. This illustrated walkthrough turns a diamond under two lights, filters the collection to stones priced at $50 or less and frames an amethyst for a downloadable portrait. Prices are dated USD references for comparable stones.
+
+<a href="https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/forma.mp4"><img src="posters/forma.jpg" alt="Forma diamond split between sunset and moonlight" width="640"></a>
+
+[Watch the 30-second demo (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/forma.mp4) · [Open the interactive demo](https://kidistzewdu.github.io/forma-studio/) · [Source code](https://github.com/KidistZewdu/forma-studio)
+
 ## RowMend
 
 I built RowMend to help people review CSV and Excel files before using them in reports. In the demo, I use a fictional inventory to fix a missing date, review two spacing fixes, check the change history, and export a CSV.
