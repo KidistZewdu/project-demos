@@ -1,6 +1,10 @@
 # Project demos
 
-I share short walkthroughs of my software projects. I use fictional records, sample prices, and simulated traffic to show how the projects work.
+[**Watch Forma (MP4)**](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/forma.mp4) · [Watch RowMend (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/rowmend.mp4) · [Featured projects](#featured-projects) · [Developer tools](#career-and-developer-tools)
+
+[![Play button on an illustrated stack of project walkthroughs](docs/preview.png)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/forma.mp4)
+
+Browse short walkthroughs of my software projects, from a 3D gemstone gallery to an offline field reporting app. I use fictional records, sample prices and simulated traffic. Each entry links to its video or demo, with source code where available.
 
 ## Forma
 
