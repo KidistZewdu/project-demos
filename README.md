@@ -1,6 +1,6 @@
 # Project demos
 
-[**Browse all 30 projects**](#project-index) · [Watch Forma (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/forma.mp4) · [Play Starhop](https://kidistzewdu.github.io/starhop/) · [Visit my portfolio](https://kidist-zewdu.vercel.app/)
+[**Browse all 31 projects**](#project-index) · [Watch Forma (MP4)](https://raw.githubusercontent.com/KidistZewdu/project-demos/main/videos/forma.mp4) · [Play Starhop](https://kidistzewdu.github.io/starhop/) · [Visit my portfolio](https://kidist-zewdu.vercel.app/)
 
 [![Illustrated stack of project walkthroughs. Open the gallery index.](docs/preview.png)](#project-index)
 
@@ -10,7 +10,7 @@ Choose a project below to launch a live app, play a game or open a short video. 
 
 | Collection | Projects |
 | --- | --- |
-| **[Featured projects](#featured-projects)** | [Orbita](#orbita) · [Menged 3D](#menged-3d) · [Forma](#forma) · [Tizita](#tizita) · [ArchNova](#archnova) · [RowMend](#rowmend) · [Quorum](#quorum) · [Junction Lab](#junction-lab) · [My portfolio](#my-portfolio) |
+| **[Featured projects](#featured-projects)** | [Apple Showroom](#apple-showroom) · [Orbita](#orbita) · [Menged 3D](#menged-3d) · [Forma](#forma) · [Tizita](#tizita) · [ArchNova](#archnova) · [RowMend](#rowmend) · [Quorum](#quorum) · [Junction Lab](#junction-lab) · [My portfolio](#my-portfolio) |
 | **[Browser games](#browser-games)** | [Starhop](#starhop) · [Finloom](#finloom) |
 | **[Community and education](#community-and-education)** | [Woreta School Portal](#woreta-school-portal) · [Ye Wuha Tigena](#ye-wuha-tigena) · [Little Grove](#little-grove) · [Service Queue](#service-queue) · [Menesha](#menesha) · [UnifiedCare](#unifiedcare) · [Stride](#stride) |
 | **[Orders, bookings, and reporting](#orders-bookings-and-reporting)** | [T-Shaworma](#t-shaworma) · [Kitroom](#kitroom) · [Field Reports](#field-reports) · [Partner Follow-Up Tracker](#partner-follow-up-tracker) · [Secure Orders Lab](#secure-orders-lab) |
@@ -18,6 +18,14 @@ Choose a project below to launch a live app, play a game or open a short video. 
 | **[Academic projects](#academic-projects)** | [AAU Website Testing](#aau-website-testing) · [Molecule Solubility GNN](#molecule-solubility-gnn) |
 
 ## Featured projects
+
+### Apple Showroom
+
+[**Launch Apple Showroom**](https://kidistzewdu.github.io/apple-showroom/) · [Play the 64-second tour](https://kidistzewdu.github.io/apple-showroom/#film) · [View all eight products](https://kidistzewdu.github.io/apple-showroom/#collection) · [Source code](https://github.com/KidistZewdu/apple-showroom) · [All projects ↑](#project-index)
+
+[![Eight Apple products against a blue sky, including an iPhone, Apple Watch, MacBook Air and Vision Pro.](posters/apple-showroom.png)](https://kidistzewdu.github.io/apple-showroom/#collection)
+
+Pick a product, rotate it and pull its components apart. Try a different finish or let the guided tour take you through all six rooms.
 
 ### Orbita
 
